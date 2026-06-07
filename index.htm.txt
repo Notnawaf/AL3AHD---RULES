@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مدينة العهد - القوانين</title>
+
+<style>
+:root{
+    --bg:#0b1220;
+    --card:#111a2e;
+    --accent:#fbbf24;
+    --text:#ffffff;
+    --muted:#94a3b8;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: Tahoma, Arial, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+}
+
+/* HEADER */
+header{
+    padding:25px;
+    text-align:center;
+    background:#0f172a;
+    border-bottom:2px solid var(--accent);
+}
+
+header h1{
+    color:var(--accent);
+    font-size:28px;
+}
+
+header p{
+    color:var(--muted);
+    margin-top:5px;
+}
+
+/* LAYOUT */
+.container{
+    display:flex;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:260px;
+    background:#0f172a;
+    min-height:100vh;
+    padding:20px;
+    position:sticky;
+    top:0;
+    border-left:1px solid #1f2a44;
+}
+
+.sidebar h3{
+    color:var(--accent);
+    margin-bottom:10px;
+}
+
+.sidebar a{
+    display:block;
+    color:var(--text);
+    text-decoration:none;
+    padding:10px;
+    border-radius:8px;
+    margin-bottom:6px;
+    transition:0.2s;
+    font-size:14px;
+}
+
+.sidebar a:hover{
+    background:#1f2a44;
+    color:var(--accent);
+}
+
+/* CONTENT */
+.content{
+    flex:1;
+    padding:25px;
+}
+
+.section{
+    background:var(--card);
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:12px;
+    border-right:4px solid var(--accent);
+}
+
+.section h2{
+    color:var(--accent);
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+.section ul{
+    padding-right:20px;
+}
+
+.section li{
+    margin-bottom:10px;
+    line-height:1.8;
+    color:#e5e7eb;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0f172a;
+    border-top:1px solid #1f2a44;
+    color:var(--muted);
+}
+
+/* MOBILE */
+@media(max-width:900px){
+    .container{
+        flex-direction:column;
+    }
+    .sidebar{
+        width:100%;
+        min-height:auto;
+        position:relative;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>مدينة العهد</h1>
+    <p>القوانين الرسمية للمدينة والقطاعات</p>
+</header>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <h3>📌 القوانين</h3>
+    <a href="#city">قانون المدينة</a>
+    <a href="#crime">قانون الإجرام</a>
+    <a href="#smuggle">التهريب</a>
+    <a href="#port">الميناء</a>
+    <a href="#discord">الديسكورد</a>
+
+    <h3 style="margin-top:15px;">🚓 القطاعات</h3>
+    <a href="#police">الأمن العام</a>
+    <a href="#border">حرس الحدود</a>
+    <a href="#ems">الهلال الأحمر</a>
+    <a href="#mech">الميكانيكي</a>
+    <a href="#stream">الستريمر</a>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+<!-- CITY -->
+<div id="city" class="section">
+<h2>قانون المدينة</h2>
+<ul>
+<li>يمنع VDM الصدم العشوائي.</li>
+<li>يمنع RDM القتل العشوائي.</li>
+<li>يمنع الترصد للعساكر.</li>
+<li>يجب اسم واقعي داخل المدينة.</li>
+<li>يمنع السب والقذف بجميع أنواعه.</li>
+<li>يمنع التواصل الخارجي أثناء التمثيل.</li>
+<li>يمنع سرقة مركبات الوظائف.</li>
+</ul>
+</div>
+
+<!-- CRIME -->
+<div id="crime" class="section">
+<h2>قانون الإجرام</h2>
+<ul>
+<li>يمنع طلب خروج الأمن من موقع السرقة.</li>
+<li>يجب الالتزام بالتمثيل الواقعي.</li>
+<li>يمنع الخطف بدون حوار.</li>
+<li>يمنع قتل المفاوض.</li>
+<li>يمنع التدخل بسيناريو لا يخصك.</li>
+<li>يمنع حمل الرهينة داخل المركبة بوضع تهديد.</li>
+<li>يسمح بالسرقة بدون رهينة ضمن النظام.</li>
+</ul>
+</div>
+
+<!-- SMUGGLE -->
+<div id="smuggle" class="section">
+<h2>قانون التهريب</h2>
+<ul>
+<li>يمنع الهروب سباحة.</li>
+<li>يمنع إطلاق النار العشوائي.</li>
+<li>يجب تجهيز قارب للهروب.</li>
+<li>يمنع التخريب داخل الميناء.</li>
+<li>يمنع دخول أطراف خارج السيناريو.</li>
+</ul>
+</div>
+
+<!-- PORT -->
+<div id="port" class="section">
+<h2>قانون الميناء</h2>
+<ul>
+<li>الالتزام بالطابور والمسافات.</li>
+<li>يمنع الدخول بعكس السير.</li>
+<li>الالتزام بتعليمات حرس الحدود.</li>
+<li>يمنع الفوضى وتعطيل الحركة.</li>
+<li>يمنع النزول بدون إذن.</li>
+</ul>
+</div>
+
+<!-- DISCORD -->
+<div id="discord" class="section">
+<h2>قوانين الديسكورد</h2>
+<ul>
+<li>يمنع الروابط الدعائية.</li>
+<li>يمنع الإساءة أو العنصرية.</li>
+<li>يمنع المحتوى المخالف.</li>
+<li>يمنع انتحال الإدارة.</li>
+<li>الاحترام إلزامي للجميع.</li>
+</ul>
+</div>
+
+<!-- POLICE -->
+<div id="police" class="section">
+<h2>الأمن العام</h2>
+<ul>
+<li>احترام المواطنين.</li>
+<li>يمنع رفع السلاح بدون سبب.</li>
+<li>يمنع الاعتقال بدون دليل.</li>
+<li>يمنع استغلال السلطة.</li>
+<li>الالتزام بالأنظمة العسكرية.</li>
+</ul>
+</div>
+
+<!-- BORDER -->
+<div id="border" class="section">
+<h2>حرس الحدود</h2>
+<ul>
+<li>احترام المواطنين.</li>
+<li>يمنع إساءة استخدام الصلاحيات.</li>
+<li>يمنع التستر على المجرمين.</li>
+<li>الالتزام بالبلاغات.</li>
+<li>الانضباط العسكري.</li>
+</ul>
+</div>
+
+<!-- EMS -->
+<div id="ems" class="section">
+<h2>الهلال الأحمر</h2>
+<ul>
+<li>يمنع الإجرام.</li>
+<li>يمنع حمل السلاح.</li>
+<li>الالتزام بالزي الرسمي.</li>
+<li>عدم دخول الاشتباكات.</li>
+<li>اتباع تعليمات العمليات.</li>
+</ul>
+</div>
+
+<!-- MECHANIC -->
+<div id="mech" class="section">
+<h2>الميكانيكي</h2>
+<ul>
+<li>إصلاح المركبات.</li>
+<li>تقديم المساعدة.</li>
+<li>تغيير الزيوت.</li>
+<li>يمنع استغلال المواطنين.</li>
+<li>يمنع التعاون مع المجرمين.</li>
+</ul>
+</div>
+
+<!-- STREAMER -->
+<div id="stream" class="section">
+<h2>الستريمر</h2>
+<ul>
+<li>يجب وضع اسم مدينة العهد في البث.</li>
+<li>يمنع الإساءة للسيرفر.</li>
+<li>يمنع سب اللاعبين.</li>
+<li>مخالفة القوانين تؤدي لسحب الرتبة.</li>
+</ul>
+</div>
+
+</div>
+</div>
+
+<footer>
+© جميع الحقوق محفوظة - مدينة العهد
+</footer>
+
+</body>
+</html>
